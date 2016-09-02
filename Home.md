@@ -13,4 +13,10 @@
 
 #UA:
   source:必填 需要解析属性
+
+#JGrok:
+  srcs:必填 list 结构，需要grok解析的属性["e","b"]
+  
+  patterns:必填 map结构，需要的正则表达式，{"pattern":"[0-9A-B]"}
+
    
