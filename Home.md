@@ -1,3 +1,6 @@
+#Add:
+   fields:必填 map结构({"host":"hostname"})//hosshu'xintname本生是event里的属性，则就会取event.hostname里的值
+
 #DateISO8601:
    match:必填 map结构（{"timestamp":{"srcFormat":"dd/MMM/yyyy:HH:mm:ss Z","target":"timestamp","locale":"en"}}）
 
