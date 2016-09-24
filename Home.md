@@ -27,8 +27,5 @@
   如果:grok自带的已经有了,正则表达式不需要写，列如:{"%{COMBINEDAPACHELOG}":""}
 
 #Json:
-  field:必填 
-
-  target:不填就覆盖原来的属性
-
+  fields:必填 map 结构 example {"messgae":"messgae1"} 源属性是message  目标属性message1，没有目标属性可以为“”
    
