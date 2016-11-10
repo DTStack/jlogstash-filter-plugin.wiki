@@ -6,6 +6,7 @@
 
 #Remove:
   fields:必填 list结构
+  removeNULL:默认值false ，是否删除null或空字符串字段
 
 #Rename:
   fields:必填 map结构{"oldname":"newname"}
