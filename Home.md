@@ -1,5 +1,9 @@
 #Add:
-   fields:必填 map结构({"host":"hostname"})//hosshu'xintname本生是event里的属性，则就会取event.hostname里的值
+   fields:必填 map结构({"host":"hostname","ip":"%{ip}%"})
+   
+   //hostname本生是event里的属性，则就会取event.hostname里的值,没有就是原声的字符串hostname,
+   %{ip}% 这样就表示调用内置函数获取本机ip
+   现在的内置函数有hostname，timestamp，ip
 
 #DateISO8601:
    match:必填 map结构（{"timestamp":{"srcFormat":"dd/MMM/yyyy:HH:mm:ss Z","target":"timestamp","locale":"en"}}）
